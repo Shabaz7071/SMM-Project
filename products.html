@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All — NOVA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a href="index.html" class="logo">NO<span>VA</span></a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <span class="nav-link nav-dropdown-toggle active">Shop <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+        <div class="nav-dropdown-menu">
+          <a href="products.html?gender=women">Women</a>
+          <a href="products.html?gender=men">Men</a>
+          <a href="products.html">All Products</a>
+        </div>
+      </div>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Journal</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="login.html" class="header-icon-btn" title="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart.html" class="header-icon-btn" style="position:relative;" title="Cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <span class="section-kicker">Our Collection</span>
+    <h1>Shop <em>Everything</em></h1>
+    <p>Thoughtfully designed clothing for women and men. Filter by category and find your next favourite piece.</p>
+  </div>
+</div>
+
+<!-- GENDER TABS -->
+<div class="gender-bar" style="position:relative; top:auto; border-bottom: 1px solid var(--sand); border-top: 1px solid var(--sand);">
+  <button class="gender-tab active" data-gender="all">All</button>
+  <button class="gender-tab" data-gender="women">Women</button>
+  <button class="gender-tab" data-gender="men">Men</button>
+</div>
+
+<!-- PRODUCTS -->
+<main class="products-section">
+  <div class="products-toolbar">
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="tops">Tops</button>
+      <button class="filter-tab" data-filter="bottoms">Bottoms</button>
+      <button class="filter-tab" data-filter="dresses">Dresses</button>
+      <button class="filter-tab" data-filter="outerwear">Outerwear</button>
+      <button class="filter-tab" data-filter="knitwear">Knitwear</button>
+    </div>
+    <select class="sort-select" onchange="sortProducts(this.value)">
+      <option value="default">Sort: Featured</option>
+      <option value="price-low">Price: Low to High</option>
+      <option value="price-high">Price: High to Low</option>
+      <option value="new">Newest First</option>
+    </select>
+  </div>
+
+  <div class="products-grid" id="products-grid">
+
+    <!-- WOMEN SECTION -->
+    <div class="gender-section-title" data-gender-section="women">
+      Women's Edit <span>SS25</span>
+    </div>
+
+    <div class="product-card" data-category="dresses" data-gender-section="women">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b4f7d?w=500&q=80" alt="Linen Midi Dress" loading="lazy">
+        <div class="card-badge new">New</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Linen Midi Dress', 145, '', 'Women — Dresses')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Dresses</div>
+        <h3 class="card-name">Linen Midi Dress</h3>
+        <div class="card-price-row"><span class="card-price">$145</span><button class="add-cart-btn" onclick="addToCart('Linen Midi Dress', 145, '', 'Women')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="tops" data-gender-section="women">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500&q=80" alt="Silk Cami Top" loading="lazy">
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Silk Cami Top', 79, '', 'Women — Tops')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Tops</div>
+        <h3 class="card-name">Silk Cami Top</h3>
+        <div class="card-price-row"><span class="card-price">$79</span><button class="add-cart-btn" onclick="addToCart('Silk Cami Top', 79, '', 'Women')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="bottoms" data-gender-section="women">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&q=80" alt="Wide Leg Trousers" loading="lazy">
+        <div class="card-badge sale">Sale</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Wide Leg Trousers', 98, '', 'Women — Bottoms')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Bottoms</div>
+        <h3 class="card-name">Wide Leg Trousers</h3>
+        <div class="card-price-row"><span class="card-price">$98</span><span class="card-original">$135</span><button class="add-cart-btn" onclick="addToCart('Wide Leg Trousers', 98, '', 'Women')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="outerwear" data-gender-section="women">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500&q=80" alt="Oversized Trench" loading="lazy">
+        <div class="card-badge new">New</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Oversized Trench', 265, '', 'Women — Outerwear')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Outerwear</div>
+        <h3 class="card-name">Oversized Trench Coat</h3>
+        <div class="card-price-row"><span class="card-price">$265</span><button class="add-cart-btn" onclick="addToCart('Oversized Trench', 265, '', 'Women')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="knitwear" data-gender-section="women">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&q=80" alt="Cashmere Jumper" loading="lazy">
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Cashmere Jumper', 185, '', 'Women — Knitwear')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Knitwear</div>
+        <h3 class="card-name">Cashmere Jumper</h3>
+        <div class="card-price-row"><span class="card-price">$185</span><button class="add-cart-btn" onclick="addToCart('Cashmere Jumper', 185, '', 'Women')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="dresses" data-gender-section="women">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1551163943-3f7053a8f3b3?w=500&q=80" alt="Wrap Maxi Dress" loading="lazy">
+        <div class="card-badge sale">Sale</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Wrap Maxi Dress', 118, '', 'Women — Dresses')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Dresses</div>
+        <h3 class="card-name">Wrap Maxi Dress</h3>
+        <div class="card-price-row"><span class="card-price">$118</span><span class="card-original">$160</span><button class="add-cart-btn" onclick="addToCart('Wrap Maxi Dress', 118, '', 'Women')">Add →</button></div>
+      </div>
+    </div>
+
+    <!-- MEN'S SECTION -->
+    <div class="gender-section-title" data-gender-section="men">
+      Men's Edit <span>SS25</span>
+    </div>
+
+    <div class="product-card" data-category="tops" data-gender-section="men">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1617922001439-4a2e6562f328?w=500&q=80" alt="Relaxed Oxford" loading="lazy">
+        <div class="card-badge new">New</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Relaxed Oxford Shirt', 89, '', 'Men — Tops')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Tops</div>
+        <h3 class="card-name">Relaxed Oxford Shirt</h3>
+        <div class="card-price-row"><span class="card-price">$89</span><button class="add-cart-btn" onclick="addToCart('Relaxed Oxford Shirt', 89, '', 'Men')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="knitwear" data-gender-section="men">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Merino Rollneck" loading="lazy">
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Merino Rollneck', 128, '', 'Men — Knitwear')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Knitwear</div>
+        <h3 class="card-name">Merino Rollneck</h3>
+        <div class="card-price-row"><span class="card-price">$128</span><button class="add-cart-btn" onclick="addToCart('Merino Rollneck', 128, '', 'Men')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="bottoms" data-gender-section="men">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500&q=80" alt="Tapered Chinos" loading="lazy">
+        <div class="card-badge new">New</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Tapered Chinos', 105, '', 'Men — Bottoms')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Bottoms</div>
+        <h3 class="card-name">Tapered Chinos</h3>
+        <div class="card-price-row"><span class="card-price">$105</span><button class="add-cart-btn" onclick="addToCart('Tapered Chinos', 105, '', 'Men')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="outerwear" data-gender-section="men">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=500&q=80" alt="Wool Overcoat" loading="lazy">
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Wool Overcoat', 310, '', 'Men — Outerwear')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Outerwear</div>
+        <h3 class="card-name">Wool Overcoat</h3>
+        <div class="card-price-row"><span class="card-price">$310</span><button class="add-cart-btn" onclick="addToCart('Wool Overcoat', 310, '', 'Men')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="tops" data-gender-section="men">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80" alt="Cotton Crew Tee" loading="lazy">
+        <div class="card-badge sale">Sale</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Cotton Crew Tee', 45, '', 'Men — Tops')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Tops</div>
+        <h3 class="card-name">Cotton Crew Tee</h3>
+        <div class="card-price-row"><span class="card-price">$45</span><span class="card-original">$60</span><button class="add-cart-btn" onclick="addToCart('Cotton Crew Tee', 45, '', 'Men')">Add →</button></div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="bottoms" data-gender-section="men">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?w=500&q=80" alt="Slim Selvedge Jeans" loading="lazy">
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Slim Selvedge Jeans', 155, '', 'Men — Bottoms')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Bottoms</div>
+        <h3 class="card-name">Slim Selvedge Jeans</h3>
+        <div class="card-price-row"><span class="card-price">$155</span><button class="add-cart-btn" onclick="addToCart('Slim Selvedge Jeans', 155, '', 'Men')">Add →</button></div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo footer-logo">NO<span>VA</span></a>
+      <p>Minimal clothing for all. Designed with intention, worn with ease.</p>
+      <div class="social-icons">
+        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://pinterest.com" target="_blank" class="social-icon" aria-label="Pinterest"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 100 20c.6 0 1.2-.06 1.77-.17-.3-.78-.58-1.97-.12-2.83l.86-3.62s-.22-.44-.22-1.1c0-1.03.6-1.8 1.34-1.8.63 0 .94.48.94 1.05 0 .64-.41 1.6-.62 2.49-.18.74.37 1.35 1.1 1.35 1.32 0 2.21-1.7 2.21-3.7 0-1.53-1.04-2.68-2.93-2.68-2.14 0-3.48 1.6-3.48 3.39 0 .61.18 1.04.46 1.37a.42.42 0 01.1.4l-.18.71c-.06.22-.2.28-.36.2-1.02-.42-1.5-1.53-1.5-2.78 0-2.06 1.74-4.55 5.19-4.55 2.8 0 4.64 2.04 4.64 4.23 0 2.9-1.6 5.07-3.96 5.07-.79 0-1.54-.43-1.8-.91l-.5 1.97c-.18.7-.67 1.58-1 2.1A10 10 0 0012 2z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-links"><h4>Shop</h4><a href="products.html?gender=women">Women</a><a href="products.html?gender=men">Men</a><a href="products.html">New Arrivals</a><a href="#">Sale</a></div>
+    <div class="footer-links"><h4>Company</h4><a href="about.html">Our Story</a><a href="blog.html">Journal</a><a href="contact.html">Contact</a></div>
+    <div class="footer-links"><h4>Help</h4><a href="#">Sizing Guide</a><a href="#">Shipping & Returns</a><a href="#">FAQ</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 NOVA. All rights reserved.</p>
+    <div class="footer-bottom-links"><a href="#">Terms</a><a href="#">Privacy</a></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+<script>
+// Pre-select gender tab from URL param
+const urlGender = new URLSearchParams(window.location.search).get('gender');
+if (urlGender) {
+  document.addEventListener('DOMContentLoaded', () => {
+    const tab = document.querySelector(`.gender-tab[data-gender="${urlGender}"]`);
+    if (tab) tab.click();
+  });
+}
+function sortProducts(val) { /* placeholder for sort logic */ }
+</script>
+</body>
+</html>

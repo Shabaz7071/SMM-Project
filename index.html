@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA — Fashion for Everyone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="index.html" class="logo">NO<span>VA</span></a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <div class="nav-dropdown">
+        <span class="nav-link nav-dropdown-toggle">Shop
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+        </span>
+        <div class="nav-dropdown-menu">
+          <a href="products.html?gender=women">Women</a>
+          <a href="products.html?gender=men">Men</a>
+          <a href="products.html">All Products</a>
+        </div>
+      </div>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link">Journal</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="login.html" class="header-icon-btn" title="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart.html" class="header-icon-btn" style="position:relative;" title="Cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" style="margin-top: var(--header-h);">
+  <div class="marquee-track">
+    <span>New Arrivals 2025</span><span class="dot">·</span>
+    <span>Free Shipping Over $150</span><span class="dot">·</span>
+    <span>Sustainable Fabrics</span><span class="dot">·</span>
+    <span>Women &amp; Men</span><span class="dot">·</span>
+    <span>30-Day Returns</span><span class="dot">·</span>
+    <span>New Arrivals 2025</span><span class="dot">·</span>
+    <span>Free Shipping Over $150</span><span class="dot">·</span>
+    <span>Sustainable Fabrics</span><span class="dot">·</span>
+    <span>Women &amp; Men</span><span class="dot">·</span>
+    <span>30-Day Returns</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero-section">
+  <div class="hero-left">
+    <span class="hero-eyebrow">SS25 Collection — Now Live</span>
+    <h1 class="hero-title">Wear What<br>You <em>Feel</em></h1>
+    <p class="hero-subtitle">Minimalist clothing designed for real life. Effortlessly thoughtful pieces for women and men who live with intention.</p>
+    <div class="hero-cta">
+      <a href="products.html?gender=women" class="btn-primary">Shop Women</a>
+      <a href="products.html?gender=men" class="btn-ghost">Shop Men</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=80" alt="NOVA Collection" loading="eager">
+    <div class="hero-right-overlay"></div>
+    <div class="hero-floating-badge">
+      <p>New Season</p>
+      <h4>Spring–Summer 2025</h4>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="stat-num">8K+</div>
+      <div class="stat-label">Happy Customers</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">200+</div>
+      <div class="stat-label">Styles Available</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Organic Fabrics</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">30-Day</div>
+      <div class="stat-label">Free Returns</div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured-section">
+  <div class="featured-header">
+    <div>
+      <span class="section-kicker">Curated Picks</span>
+      <h2 class="section-title">This Season's <em>Favourites</em></h2>
+    </div>
+    <a href="products.html" class="btn-outline">View All</a>
+  </div>
+  <div class="featured-grid">
+
+    <div class="product-card">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b4f7d?w=500&q=80" alt="Linen Midi Dress" loading="lazy">
+        <div class="card-badge new">New</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Linen Midi Dress', 145, 'https://images.unsplash.com/photo-1594938298603-c8148c4b4f7d?w=200', 'Women — Dresses')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Dresses</div>
+        <h3 class="card-name">Linen Midi Dress</h3>
+        <div class="card-price-row">
+          <span class="card-price">$145</span>
+          <button class="add-cart-btn" onclick="addToCart('Linen Midi Dress', 145, '', 'Women — Dresses')">Add to Cart →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1617922001439-4a2e6562f328?w=500&q=80" alt="Relaxed Oxford" loading="lazy">
+        <div class="card-badge new">New</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Relaxed Oxford', 89, 'https://images.unsplash.com/photo-1617922001439-4a2e6562f328?w=200', 'Men — Shirts')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Shirts</div>
+        <h3 class="card-name">Relaxed Oxford Shirt</h3>
+        <div class="card-price-row">
+          <span class="card-price">$89</span>
+          <button class="add-cart-btn" onclick="addToCart('Relaxed Oxford', 89, '', 'Men — Shirts')">Add to Cart →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&q=80" alt="Wide Leg Trousers" loading="lazy">
+        <div class="card-badge sale">Sale</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Wide Leg Trousers', 98, 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=200', 'Women — Trousers')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Women · Trousers</div>
+        <h3 class="card-name">Wide Leg Trousers</h3>
+        <div class="card-price-row">
+          <span class="card-price">$98</span>
+          <span class="card-original">$135</span>
+          <button class="add-cart-btn" onclick="addToCart('Wide Leg Trousers', 98, '', 'Women — Trousers')">Add →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Merino Rollneck" loading="lazy">
+        <div class="card-badge" style="background: var(--rust);">Hot</div>
+        <div class="card-actions">
+          <button class="card-quick" onclick="addToCart('Merino Rollneck', 128, 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200', 'Men — Knitwear')">+ Add to Cart</button>
+          <button class="card-wishlist" aria-label="Wishlist">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-cat">Men · Knitwear</div>
+        <h3 class="card-name">Merino Rollneck</h3>
+        <div class="card-price-row">
+          <span class="card-price">$128</span>
+          <button class="add-cart-btn" onclick="addToCart('Merino Rollneck', 128, '', 'Men — Knitwear')">Add to Cart →</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- COLLECTION SPLIT -->
+<section class="collection-split">
+  <div class="collection-pane">
+    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80" alt="Women's Collection" loading="lazy">
+    <div class="collection-overlay">
+      <span class="collection-kicker">Women's Edit</span>
+      <h2 class="collection-name">Effortless<br><em>Femininity</em></h2>
+      <a href="products.html?gender=women" class="collection-link">
+        Explore Collection
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="collection-pane">
+    <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&q=80" alt="Men's Collection" loading="lazy">
+    <div class="collection-overlay">
+      <span class="collection-kicker">Men's Edit</span>
+      <h2 class="collection-name">Refined<br><em>Simplicity</em></h2>
+      <a href="products.html?gender=men" class="collection-link">
+        Explore Collection
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<section class="about-strip">
+  <div class="about-strip-img">
+    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=700&q=80" alt="Our Story" loading="lazy">
+    <div class="about-img-accent"></div>
+  </div>
+  <div class="about-strip-text">
+    <span class="section-kicker">Our Philosophy</span>
+    <h2 class="section-title">Designed to Last,<br><em>Made to Move</em></h2>
+    <p>NOVA exists at the intersection of quiet luxury and everyday practicality. We design for the person who wants to look considered without trying too hard.</p>
+    <p>Every piece is crafted from carefully selected natural and recycled fibres, made in small-batch production runs to reduce waste and ensure quality control.</p>
+    <div class="values-row">
+      <div class="value-item">
+        <h4>Sustainable</h4>
+        <p>GOTS-certified organic cotton and recycled materials throughout.</p>
+      </div>
+      <div class="value-item">
+        <h4>Inclusive</h4>
+        <p>Sizes XS–3XL. Clothing designed for every body type.</p>
+      </div>
+      <div class="value-item">
+        <h4>Timeless</h4>
+        <p>No seasonal trends. Pieces built to outlast fashion cycles.</p>
+      </div>
+      <div class="value-item">
+        <h4>Ethical</h4>
+        <p>Fair wages, transparent supply chain, zero compromise.</p>
+      </div>
+    </div>
+    <a href="about.html" class="btn-outline" style="margin-top:28px;">Read Our Story</a>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <span class="section-kicker">Stay Connected</span>
+    <h2 class="section-title">Join the <em>Circle</em></h2>
+    <p>Early access to new drops, exclusive offers, and styling notes — delivered thoughtfully to your inbox.</p>
+    <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+      <input type="email" placeholder="your@email.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo footer-logo">NO<span>VA</span></a>
+      <p>Minimal clothing for all. Designed with intention, worn with ease. For women and men who move through life with purpose.</p>
+      <div class="social-icons">
+        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://pinterest.com" target="_blank" class="social-icon" aria-label="Pinterest">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 100 20c.6 0 1.2-.06 1.77-.17-.3-.78-.58-1.97-.12-2.83l.86-3.62s-.22-.44-.22-1.1c0-1.03.6-1.8 1.34-1.8.63 0 .94.48.94 1.05 0 .64-.41 1.6-.62 2.49-.18.74.37 1.35 1.1 1.35 1.32 0 2.21-1.7 2.21-3.7 0-1.53-1.04-2.68-2.93-2.68-2.14 0-3.48 1.6-3.48 3.39 0 .61.18 1.04.46 1.37a.42.42 0 01.1.4l-.18.71c-.06.22-.2.28-.36.2-1.02-.42-1.5-1.53-1.5-2.78 0-2.06 1.74-4.55 5.19-4.55 2.8 0 4.64 2.04 4.64 4.23 0 2.9-1.6 5.07-3.96 5.07-.79 0-1.54-.43-1.8-.91l-.5 1.97c-.18.7-.67 1.58-1 2.1A10 10 0 0012 2z"/></svg>
+        </a>
+        <a href="https://tiktok.com" target="_blank" class="social-icon" aria-label="TikTok">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+        </a>
+        <a href="https://youtube.com" target="_blank" class="social-icon" aria-label="YouTube">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Shop</h4>
+      <a href="products.html?gender=women">Women</a>
+      <a href="products.html?gender=men">Men</a>
+      <a href="products.html">New Arrivals</a>
+      <a href="products.html">Sale</a>
+    </div>
+    <div class="footer-links">
+      <h4>Company</h4>
+      <a href="about.html">Our Story</a>
+      <a href="blog.html">Journal</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Sustainability</a>
+    </div>
+    <div class="footer-links">
+      <h4>Help</h4>
+      <a href="#">Sizing Guide</a>
+      <a href="#">Shipping & Returns</a>
+      <a href="#">FAQ</a>
+      <a href="#">Track Order</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 NOVA. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>

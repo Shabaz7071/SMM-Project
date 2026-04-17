@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journal — NOVA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a href="index.html" class="logo">NO<span>VA</span></a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <span class="nav-link nav-dropdown-toggle">Shop <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+        <div class="nav-dropdown-menu"><a href="products.html?gender=women">Women</a><a href="products.html?gender=men">Men</a><a href="products.html">All Products</a></div>
+      </div>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="blog.html" class="nav-link active">Journal</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="login.html" class="header-icon-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+      <a href="cart.html" class="header-icon-btn" style="position:relative;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <span class="section-kicker">The NOVA Journal</span>
+    <h1>Stories, <em>Style</em> &amp; Substance</h1>
+    <p>Essays on sustainable fashion, styling notes, and the thinking behind every collection we make.</p>
+  </div>
+</div>
+
+<main class="blog-section">
+  <div class="blog-grid">
+
+    <!-- FEATURED POST -->
+    <div class="blog-card featured">
+      <div class="blog-card-img">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80" alt="The Slow Wardrobe" loading="lazy">
+      </div>
+      <span class="blog-tag">Editorial</span>
+      <h2>The Case for a Slow Wardrobe in a Fast World</h2>
+      <p>We live in an era of infinite choice and zero patience. Fashion cycles faster than ever, trend reports are published hourly, and the pressure to refresh your wardrobe every season is relentless. But what if we just... stopped? What if slowing down was actually the most radical style choice you could make?</p>
+      <div class="blog-meta">
+        <span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          8 min read
+        </span>
+        <span>April 2025</span>
+      </div>
+      <a href="#" class="blog-read-more" style="margin-top:14px; display:inline-flex;">
+        Read Article
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:4px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <!-- SECONDARY POSTS -->
+    <div>
+      <div class="blog-card" style="margin-bottom: 28px;">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80" alt="Sustainable Fabrics" loading="lazy">
+        </div>
+        <span class="blog-tag">Sustainability</span>
+        <h2>What GOTS Certification Really Means for Your Clothes</h2>
+        <p>Behind the label: a plain-language guide to organic textile certification.</p>
+        <div class="blog-meta" style="margin-top:10px;">
+          <span>5 min read</span>
+          <span>March 2025</span>
+        </div>
+        <a href="#" class="blog-read-more" style="margin-top:10px; display:inline-flex;">Read →</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1617922001439-4a2e6562f328?w=600&q=80" alt="Men Style" loading="lazy">
+        </div>
+        <span class="blog-tag">Style Guide</span>
+        <h2>How to Build a Men's Capsule Wardrobe in 2025</h2>
+        <p>10 pieces, infinite outfits. The NOVA approach to getting dressed effortlessly.</p>
+        <div class="blog-meta" style="margin-top:10px;">
+          <span>6 min read</span>
+          <span>February 2025</span>
+        </div>
+        <a href="#" class="blog-read-more" style="margin-top:10px; display:inline-flex;">Read →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MORE ARTICLES -->
+  <div style="margin-top: 64px; border-top: 1px solid var(--sand); padding-top: 56px;">
+    <span class="section-kicker" style="margin-bottom:16px; display:block;">More from the Journal</span>
+    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+
+      <div class="blog-card">
+        <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=500&q=80" alt="Women Style" loading="lazy"></div>
+        <span class="blog-tag">Style Guide</span>
+        <h2 style="font-size:1.1rem;">The 5-Piece Women's Spring Wardrobe</h2>
+        <p>A warm-weather edit that works from 7am to 10pm without a wardrobe change.</p>
+        <div class="blog-meta" style="margin-top:8px;"><span>4 min read</span><span>January 2025</span></div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=500&q=80" alt="Portugal Factory" loading="lazy"></div>
+        <span class="blog-tag">Behind the Brand</span>
+        <h2 style="font-size:1.1rem;">Inside Our Factory in Porto</h2>
+        <p>A visit to the family-run factory where every NOVA piece comes to life.</p>
+        <div class="blog-meta" style="margin-top:8px;"><span>7 min read</span><span>December 2024</span></div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&q=80" alt="Colour Theory" loading="lazy"></div>
+        <span class="blog-tag">Design Notes</span>
+        <h2 style="font-size:1.1rem;">Why We Chose Sage: A Colour Story</h2>
+        <p>The thinking behind NOVA's signature palette and how to wear neutrals like a pro.</p>
+        <div class="blog-meta" style="margin-top:8px;"><span>3 min read</span><span>November 2024</span></div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <span class="section-kicker">Stay Connected</span>
+    <h2 class="section-title">Join the <em>Circle</em></h2>
+    <p>New journal entries, early access to drops, and exclusive offers — delivered with care.</p>
+    <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+      <input type="email" placeholder="your@email.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo footer-logo">NO<span>VA</span></a>
+      <p>Minimal clothing for all. Designed with intention, worn with ease.</p>
+    </div>
+    <div class="footer-links"><h4>Shop</h4><a href="products.html?gender=women">Women</a><a href="products.html?gender=men">Men</a><a href="products.html">New Arrivals</a></div>
+    <div class="footer-links"><h4>Company</h4><a href="about.html">Our Story</a><a href="blog.html">Journal</a><a href="contact.html">Contact</a></div>
+    <div class="footer-links"><h4>Help</h4><a href="#">Sizing Guide</a><a href="#">Returns</a><a href="#">FAQ</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 NOVA. All rights reserved.</p><div class="footer-bottom-links"><a href="#">Terms</a><a href="#">Privacy</a></div></div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>
